@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Raksha Bandhan Vaishnavi</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+overflow-x:hidden;
+text-align:center;
+}
+.container{padding:40px 20px;}
+h1{color:#fff;font-size:2.2rem;}
+.card{
+background:rgba(255,255,255,0.85);
+max-width:700px;
+margin:20px auto;
+padding:20px;
+border-radius:20px;
+}
+.gallery img{
+width:180px;height:220px;object-fit:cover;
+margin:10px;border-radius:15px;
+}
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:float 8s linear infinite;
+}
+@keyframes float{
+from{transform:translateY(0);opacity:1}
+to{transform:translateY(-110vh);opacity:0}
+}
+.gift{font-size:70px;animation:bounce 2s infinite;}
+@keyframes bounce{
+50%{transform:translateY(-10px)}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="gift">🎁</div>
+<h1>Happy Raksha Bandhan, Vaishnavi! ❤️🌸</h1>
+<div class="card">
+<p><b>Wishing you happiness, success, and lots of smiles always. ✨</b></p>
+<div class="gallery">
+<img src="photo1.jpg" alt="Photo 1">
+<img src="photo2.jpg" alt="Photo 2">
+<img src="photo3.jpg" alt="Photo 3">
+</div>
+<p>Replace photo1.jpg, photo2.jpg and photo3.jpg with your images.</p>
+<p>Add your music file and use an audio tag if needed.</p>
+</div>
+</div>
+<script>
+for(let i=0;i<25;i++){
+let h=document.createElement('div');
+h.className='heart';
+h.innerHTML='❤️';
+h.style.left=Math.random()*100+'vw';
+h.style.animationDelay=Math.random()*8+'s';
+document.body.appendChild(h);
+}
+</script>
+</body>
+</html>
